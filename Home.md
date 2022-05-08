@@ -1,5 +1,3 @@
-<meta name="google-site-verification" content="x6_j95sd30Qo2ffXAO0Gob75R6S6mRjvblFuEJHurrw" />
-
 # After the Fall 攻略 Wiki
 
 ## はじめに
