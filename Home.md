@@ -1,5 +1,7 @@
+<meta name="google-site-verification" content="x6_j95sd30Qo2ffXAO0Gob75R6S6mRjvblFuEJHurrw" />
+
 # After the Fall 攻略 Wiki
-　
+
 ## はじめに
 アフター・ザ・フォール(ATF)は、最初のチュートリアル以外にほぼ説明がないので色々と情報をまとめました。想定読者はATF購入済み方です。購入を検討している方は、以下の動画が参考になると思います。なお、私のVR環境であるQuest2をベースに記載しています。他のVR環境と異なる場合がありますので、ご承知おきください。記載の内容は Patch version 1.5.37145 (2022/4/28) 時点です。
 
