@@ -3,3 +3,6 @@
 
 ![ネットワーク設定](https://user-images.githubusercontent.com/1223395/167634395-569fd7b6-efe2-47cd-8d5e-a5f783f4bbc0.png)
 
+## キャリブレーションスキップ
+起動後のキャリブレーションは設定でスキップできる。
+
