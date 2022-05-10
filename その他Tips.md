@@ -1,4 +1,5 @@
 ## 人が少ないとき
 ネットワークを北米リージョンにすると、人が多い気がする。物理的に遠く、遅延が大きいためか、接続切れが多い気がする。
 
-![ネットワーク設定](https://user-images.githubusercontent.com/1223395/167627863-805498da-6b4e-4e41-a3a3-7aacdfc1e6cd.png)
+![ネットワーク設定](https://user-images.githubusercontent.com/1223395/167634395-569fd7b6-efe2-47cd-8d5e-a5f783f4bbc0.png)
+
