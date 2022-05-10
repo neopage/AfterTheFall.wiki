@@ -15,4 +15,5 @@
 * [ソロ・ナイトメア攻略](https://github.com/neopage/AfterTheFall/wiki/%E3%82%BD%E3%83%AD%E3%83%BB%E3%83%8A%E3%82%A4%E3%83%88%E3%83%A1%E3%82%A2%E6%94%BB%E7%95%A5)
 * [武器・アイテム](https://github.com/neopage/AfterTheFall/wiki/%E6%AD%A6%E5%99%A8%E3%83%BB%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0)
 * [用語集](https://github.com/neopage/AfterTheFall/wiki/%E7%94%A8%E8%AA%9E%E9%9B%86)
+[その他Tips](https://github.com/neopage/AfterTheFall/wiki/%E3%81%9D%E3%81%AE%E4%BB%96Tips)
 * [関連リンク](https://github.com/neopage/AfterTheFall/wiki/%E9%96%A2%E9%80%A3%E3%83%AA%E3%83%B3%E3%82%AF)
